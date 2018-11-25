@@ -1,0 +1,7 @@
+#Uradjeno do sada:
+
+Zamenila sam osvetljenje za oba izgraca, sada svaki ima svoje svetlo sa druge pozicije, dodala sam akciju u kojoj se pojavljuje lopta koju ako pregaze dobijaju bonus poene, zatim sam dodala ispisivanje teksta na ekran pri pokretanju igrice, tokom igrice ispisivanje skora i obavestenje o kraju igre, tj isteku vremena, ko je pobednik i kako izaci iz igre.
+
+#Planirano za sledecu sedmicu:
+
+Da sredim izbacivanje Segmentation fault-a pri ispisivanju poruka na ekran, blokiranje igraca pri isteku vremena posto je to jos uvek moguce, mozda da ubacim sliku za pozadinu.
