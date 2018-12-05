@@ -1,0 +1,9 @@
+#Uradjeno do sada:
+
+Ubacila sam sliku, i iskljucila kretanje igraca nakon isteka vremena.
+
+
+#Planirano za sledecu sedmicu:
+
+Da sprecim rotiranje rezultata dok se rotira cela scena pri prelasku preko plave kupe koja se random pojavljuje.
+Da ukljucim ubrzanje igraca u smislu da kada dodirne neko polje brze prelazi polja, tj sa prelaskom na sledeci kvadrat da igrac oboji jos nekoliko polja oko sebe. 
