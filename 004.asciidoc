@@ -1,0 +1,9 @@
+#Uradjeno do sada
+
+Zamenila sam sliku, izostrila je.
+Zamenila poruke koje se ispisuju na ekranu.
+Dodata je jos jedna akcija za igrace.
+
+#Planirano za sledecu nedelju
+
+Da ubacim novu akciju, providnost ida ukljucim koriscenje kliping ravni.
