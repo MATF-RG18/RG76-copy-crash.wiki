@@ -1,0 +1,4 @@
+---- Uradjeno je do sada----
+
+Ubaceno je koriscenje tastera 'p' za pauzu.
+Reorganizovan kod.
